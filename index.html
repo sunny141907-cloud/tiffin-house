@@ -8,237 +8,261 @@
 <title>Tiffen House | Piduguralla</title>
 
 <style>
-
-/* BASIC SETTINGS */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #fffaf0;
+    background: #fffaf2;
     color: #333;
 }
 
-/* HEADER */
 header {
-    background: #153c2c;
+    background: #8b2500;
     color: white;
-    padding: 22px;
     text-align: center;
+    padding: 25px 15px;
 }
 
 header h1 {
-    color: #f5c66b;
     font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
 }
 
 nav {
-    margin-top: 15px;
+    background: #5e1900;
+    padding: 13px;
+    text-align: center;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 12px;
+    margin: 0 12px;
+    font-weight: bold;
 }
 
-/* HOME SECTION */
 .hero {
-    background: linear-gradient(135deg, #153c2c, #397451);
+    background: linear-gradient(#0007, #0007),
+    url("https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=1200");
+    background-size: cover;
+    background-position: center;
     color: white;
     text-align: center;
-    padding: 100px 20px;
+    padding: 110px 15px;
 }
 
 .hero h2 {
-    font-size: 42px;
+    font-size: 36px;
     margin-bottom: 15px;
 }
 
 .hero p {
     font-size: 18px;
+}
+
+.section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 28px;
+    color: #8b2500;
     margin-bottom: 25px;
 }
 
-.hero a {
-    background: #f5c66b;
-    color: #153c2c;
-    padding: 14px 25px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-/* MENU SECTION */
 .menu {
-    padding: 60px 20px;
-    text-align: center;
-}
-
-.menu h2 {
-    color: #153c2c;
-    font-size: 32px;
-    margin-bottom: 30px;
-}
-
-.food-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 25px;
+    max-width: 1100px;
+    margin: auto;
 }
 
-.food-card {
+.item {
     background: white;
-    width: 220px;
-    padding: 30px 20px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px #ddd;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
     transition: 0.3s;
 }
 
-.food-card:hover {
-    transform: translateY(-7px);
+.item:hover {
+    transform: translateY(-5px);
 }
 
-.food-card .emoji {
-    font-size: 55px;
+.item img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
 }
 
-.food-card h3 {
-    margin: 15px 0;
+.item-content {
+    padding: 18px;
+}
+
+.item h3 {
+    color: #8b2500;
+    margin-bottom: 8px;
+}
+
+.item p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 12px;
 }
 
 .price {
-    color: #bd791d;
+    color: #16833b;
     font-size: 20px;
     font-weight: bold;
-    margin-top: 12px;
 }
 
-/* ABOUT SECTION */
 .about {
-    background: #e9f0e8;
-    text-align: center;
-    padding: 55px 20px;
+    background: #fff0db;
+    line-height: 1.8;
 }
 
-.about h2 {
-    color: #153c2c;
-    margin-bottom: 20px;
-}
-
-/* CONTACT SECTION */
 .contact {
-    background: #153c2c;
-    color: white;
-    text-align: center;
-    padding: 45px 20px;
+    background: #fffaf2;
     line-height: 2;
 }
 
-.contact h2 {
-    color: #f5c66b;
-}
-
-/* FOOTER */
 footer {
-    background: #10291e;
+    background: #5e1900;
     color: white;
     text-align: center;
     padding: 20px;
 }
 
-/* MOBILE DESIGN */
 @media(max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
     .hero h2 {
-        font-size: 30px;
+        font-size: 28px;
     }
 
     nav a {
-        display: inline-block;
-        margin: 7px;
-    }
-
-    .food-card {
-        width: 100%;
-        max-width: 320px;
+        margin: 0 6px;
+        font-size: 13px;
     }
 }
-
 </style>
 </head>
 
 <body>
 
 <header>
-    <h1>🍽️ TIFFEN HOUSE</h1>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#menu">Menu</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <h1>🍽️ Tiffen House</h1>
+    <p>Fresh & Delicious South Indian Food</p>
+    <p>📍 Piduguralla</p>
 </header>
 
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
 <section class="hero" id="home">
-    <h2>Welcome to Tiffen House!</h2>
-    <p>Authentic South Indian Taste in Piduguralla</p>
-    <a href="#menu">Explore Our Menu</a>
+    <h2>Welcome to Tiffen House</h2>
+    <p>Enjoy Fresh, Tasty & Delicious Food Every Day!</p>
 </section>
 
-<section class="menu" id="menu">
+<section class="section" id="menu">
+
     <h2>Our Special Menu</h2>
 
-    <div class="food-container">
+    <div class="menu">
 
-        <div class="food-card">
-            <div class="emoji">🥘</div>
-            <h3>Idli</h3>
-            <p>Soft and delicious idli</p>
-            <p class="price">₹30</p>
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600" alt="Idli">
+            <div class="item-content">
+                <h3>Soft Idli</h3>
+                <p>Soft and delicious idli served with chutney.</p>
+                <div class="price">₹30</div>
+            </div>
         </div>
 
-        <div class="food-card">
-            <div class="emoji">🥞</div>
-            <h3>Masala Dosa</h3>
-            <p>Crispy dosa with masala</p>
-            <p class="price">₹50</p>
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600" alt="Masala Dosa">
+            <div class="item-content">
+                <h3>Masala Dosa</h3>
+                <p>Crispy dosa filled with tasty potato masala.</p>
+                <div class="price">₹50</div>
+            </div>
         </div>
 
-        <div class="food-card">
-            <div class="emoji">🍩</div>
-            <h3>Vada</h3>
-            <p>Crispy medu vada</p>
-            <p class="price">₹30</p>
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600" alt="Medu Vada">
+            <div class="item-content">
+                <h3>Medu Vada</h3>
+                <p>Crispy and tasty traditional South Indian vada.</p>
+                <div class="price">₹30</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=600" alt="Poori">
+            <div class="item-content">
+                <h3>Poori</h3>
+                <p>Hot and fluffy poori served with curry.</p>
+                <div class="price">₹40</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=600" alt="South Indian Meals">
+            <div class="item-content">
+                <h3>South Indian Meals</h3>
+                <p>Traditional delicious South Indian meal.</p>
+                <div class="price">₹60</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600" alt="Plain Dosa">
+            <div class="item-content">
+                <h3>Plain Dosa</h3>
+                <p>Golden crispy dosa with fresh chutney.</p>
+                <div class="price">₹40</div>
+            </div>
         </div>
 
     </div>
 </section>
 
-<section class="about" id="about">
-    <h2>About Tiffen House</h2>
+<section class="section about" id="about">
+    <h2>About Us</h2>
     <p>
-        We serve fresh and delicious South Indian food
-        with quality ingredients and friendly service.
+        Welcome to Tiffen House, Piduguralla!
+        We serve fresh, tasty and delicious South Indian food.
+        Our goal is to provide quality food and a wonderful
+        dining experience for everyone.
     </p>
 </section>
 
-<section class="contact" id="contact">
-    <h2>Visit Our Shop</h2>
-    <p>📍 Piduguralla kallam township phase-2, Andhra Pradesh</p>
-    <p>🍽️ Fresh Food\u003Cp>🍽️ Fresh Food. Happy Customers.\u003C/p>. Happy Customers.</p>
+<section class="section contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Location: Piduguralla,kallam township</p>
+    <p>🍽️ Fresh Food | Quality Taste | Best Service</p>
 </section>
 
 <footer>
-    <p>© 2026 Tiffen House. All Rights Reserved.</p>
+    <p>© 2026 Tiffen House | Piduguralla</p>
+    <p>Thank You! Visit Again ❤️</p>
 </footer>
 
 </body>
 </html>
-
-
